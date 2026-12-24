@@ -11,3 +11,6 @@ KataBump 官网：https://katabump.com
 项目文件： app.py   
 ## 
 ![KataBump免费注册](https://xymm.ccwu.cc/36f70da69bff16462ce3958c733aea69.png)
+
+![KataBump免费注册](https://xymm.ccwu.cc/bcfd4c31fefd208ebca4116d895b2882.jpg)
+
