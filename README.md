@@ -1,7 +1,9 @@
 ## 🔗 项目介绍：Python部署运行
 
 邮箱注册免费账号 免费注册Python容器，登录服务器后台，上传文件命名为：app.py
+
 订阅地址：  /live.txt     /live.m3u
+
 后台管理： /admin   密码默认：123456
 
 KataBump 官网：https://katabump.com
