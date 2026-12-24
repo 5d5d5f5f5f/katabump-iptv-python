@@ -14,3 +14,23 @@ KataBump 官网：https://katabump.com
 
 ![KataBump免费注册](https://xymm.ccwu.cc/bcfd4c31fefd208ebca4116d895b2882.jpg)
 
+
+![KataBump免费注册](https://xymm.ccwu.cc/2fa6c1aabb802e7364019aac0ad9b0ef.png
+)
+
+![KataBump免费注册](https://xymm.ccwu.cc/570a05d6e666efea15f3ef0a5194f722.png
+)
+
+![KataBump免费注册](https://xymm.ccwu.cc/901e9c18d13b1aa30a3352bd39b7a1d4.png
+)
+
+![KataBump免费注册](https://xymm.ccwu.cc/979f467a04ae3d5435d63331ecc2a503.png
+)
+
+![KataBump免费注册](https://xymm.ccwu.cc/513e95fb4446c8431c571dbf8a919897.png
+)
+
+![KataBump免费注册](https://xymm.ccwu.cc/2cf6cb2d7ce6cb4f26fde894f98f4b82.png)
+
+
+
