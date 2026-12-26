@@ -2,7 +2,20 @@
 
 ### xymm.py 支持电脑本地/NAS/云服务器/安卓py环境等等
 
+## 示例：【云服务器】SHH 链接后 执行以下命令：
 
+mkdir -p /opt/xymm-python
+cd /opt/xymm-python
+
+apt-get update
+apt-get install -y python3 python3-pip python3-venv curl
+
+curl -fL "https://raw.githubusercontent.com/5d5d5f5f5f/katabump-iptv-python/refs/heads/main/xymm.py" -o xymm.py
+
+python3 -m venv venv
+./venv/bin/pip install --upgrade pip
+
+python3 xymm.py
 
 
 ## 🔗 项目介绍：Python部署运行
